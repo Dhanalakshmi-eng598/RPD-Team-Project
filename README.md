@@ -6,7 +6,7 @@ This project is developed as part of our RPD Team Activity. It focuses on identi
 The design and prototype have been created using Figma.
 
 ## Figma Project Link
-https://www.figma.com/make/7DOBqFvxDKInjkQlWd9nfo/Build-Farmer-Fair-Price-App?t=EPFVfean1WbqhIIG-1
+https://banana-logo-44806657.figma.site/
 
 ## Project Type
 RPD Team Activity
